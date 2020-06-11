@@ -1,2 +1,4 @@
-Welcome to the OCR wiki!
-hi
+# OPTICAL CHARACTER RECOGNITION USING OPENCV AND TESSERACT -- IMAGE TO TEXT TO SPEECH
+June 6, 2020
+## ABSTRACT:
+    Optical Character Recognition, shortly abbreviated as OCR, is the process of extracting text from an image. This project is nothing but a direct application of OCR on an image to extract text from it. This work is distinguished by four parts. The first part is obtaining the image. The second is the processing of the image using OpenCV. The third is passing the image to tesseract and obtaining the text from it. The final part is to read the text using pyttsx3. The programming language used for this project is python.
